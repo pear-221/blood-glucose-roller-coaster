@@ -1,0 +1,27 @@
+[
+  {
+    "code": "cn6",
+    "label": "成分表 6 版",
+    "full": "《中国食物成分表》标准版第 6 版（杨月欣 主编）"
+  },
+  {
+    "code": "ws601",
+    "label": "WS/T 601",
+    "full": "WS/T 601—2018《糖尿病患者膳食指导》附录 A / B"
+  },
+  {
+    "code": "intl",
+    "label": "国际 GI 表",
+    "full": "国际 GI 表（Foster-Powell 等，Am J Clin Nutr）"
+  },
+  {
+    "code": "est",
+    "label": "同类估算",
+    "full": "本工具按同类食物估算，已在表内明示"
+  },
+  {
+    "code": "zero",
+    "label": "无碳水",
+    "full": "不含可利用碳水，GI 无意义"
+  }
+]
