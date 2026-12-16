@@ -2,9 +2,18 @@
 
 用参数化模型模拟进食顺序、主食替换对餐后血糖曲线的影响。前端是单文件 HTML，可离线运行；后端 Node.js + SQLite，零第三方依赖。
 
-在线演示：https://pear-221.github.io/blood-glucose-roller-coaster/
+**在线体验入口：https://pear-221.github.io/blood-glucose-roller-coaster/**
+（GitHub Pages 只托管静态前端，可离线体验实验与曲线；后端需按下方步骤本地启动）
+
+**运行截图**
+
+首页：
 
 ![首页](docs/home.png)
+
+吃饭顺序实验的模拟结果（三条曲线与峰值）：
+
+![实验结果](docs/lab-result.png)
 
 ## 功能
 
